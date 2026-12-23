@@ -18,7 +18,7 @@
     "crypto"
   ],
   "author": "RDCM Nation",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "dependencies": {
     "express": "^4.18.2",
     "dotenv": "^16.3.1",
